@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tuya USB Power"
+  short_description: "Securely control a Tuya USB power switch"
+  default_prompt: "Use $tuya-usb-power to check or power-cycle my configured Tuya USB switch."

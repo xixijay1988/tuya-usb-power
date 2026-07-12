@@ -1,0 +1,33 @@
+# Local secrets and machine state — never commit
+config.json
+*.config.json
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.envrc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs and temporary artifacts
+*.log
+*.tmp
+*.bak
+.coverage
+htmlcov/
